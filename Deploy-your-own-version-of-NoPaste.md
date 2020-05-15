@@ -9,15 +9,7 @@
 
 > ![](https://i.imgur.com/IOAjtYU.png)
 
-### On your fork, click on the CNAME file
-
-> ![](https://i.imgur.com/eyoQAmG.png)
-
-### Click on the trash icon, then commit changes
-
-> ![](https://i.imgur.com/yUgXvDr.png) ![](https://i.imgur.com/GXAwwKY.png)
-
-### Open your fork settings
+### On your new fork, open the settings tab
 
 > ![](https://i.imgur.com/HYmk6nh.png)
 
