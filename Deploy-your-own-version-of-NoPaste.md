@@ -1,3 +1,10 @@
+## Method 1 - On your own server
+
+1. [Download](https://github.com/bokub/nopaste/archive/master.zip) all files from the NoPaste repository
+2. Just drop all the files on simple file server, and that's it!
+
+## Method 2 - Using Github Pages
+
 ### Click the "fork" button
 
 > ![](https://i.imgur.com/IOAjtYU.png)
@@ -21,4 +28,4 @@
 
 ### That's it !
 
-After a few seconds, your clone of NoPaste will be available at `https://<your-username>.github.io/nopaste/`
+After a few seconds, your clone of NoPaste will be ready to use at `https://<your-username>.github.io/nopaste/`
