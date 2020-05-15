@@ -29,4 +29,5 @@
 ### That's it !
 
 After a few seconds, your clone of NoPaste will be ready to use at:
+
 `https://<your-username>.github.io/nopaste/`
