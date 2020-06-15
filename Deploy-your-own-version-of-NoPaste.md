@@ -23,3 +23,5 @@
 After a few seconds, your clone of NoPaste will be ready to use at:
 
 `https://<your-username>.github.io/nopaste/`
+
+You can access any existing NoPaste link by replacing `https://nopaste.ml` with you own URL
