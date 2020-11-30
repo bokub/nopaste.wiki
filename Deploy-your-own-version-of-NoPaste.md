@@ -3,6 +3,9 @@
 1. [Download](https://github.com/bokub/nopaste/archive/master.zip) all files from the NoPaste repository
 2. Just drop all the files on a simple file server, and that's it!
 
+<br>
+<br>
+
 ## Method 2 - Using Github Pages
 
 ### Click the "fork" button
