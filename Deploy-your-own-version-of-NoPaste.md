@@ -25,3 +25,10 @@ After a few seconds, your clone of NoPaste will be ready to use at:
 `https://<your-username>.github.io/nopaste/`
 
 You can access any existing NoPaste link by replacing `https://nopaste.ml/` with your own URL
+
+
+For example, these two links will display exactly the same data:
+
+[`https://nopaste.ml/?l=js#XQAAAQAbAAAAAAAAAAAxm8oZxevp1x0I+WLb1PIk9ts4NmkQ3Mgh131LqTUm///MigAA`](https://nopaste.ml/?l=js#XQAAAQAbAAAAAAAAAAAxm8oZxevp1x0I+WLb1PIk9ts4NmkQ3Mgh131LqTUm///MigAA)
+
+[`https://bokub.github.io/nopaste/?l=js#XQAAAQAbAAAAAAAAAAAxm8oZxevp1x0I+WLb1PIk9ts4NmkQ3Mgh131LqTUm///MigAA`](https://bokub.github.io/nopaste/?l=js#XQAAAQAbAAAAAAAAAAAxm8oZxevp1x0I+WLb1PIk9ts4NmkQ3Mgh131LqTUm///MigAA)
