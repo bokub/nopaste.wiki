@@ -10,15 +10,16 @@
 
 ### Click the "fork" button
 
-> ![](https://i.imgur.com/IOAjtYU.png)
+<p align="center"><img src="https://i.imgur.com/3BDajff.png" alt="Fork" width="665"></p>
 
 ### On your new fork, open the settings tab
 
-> ![](https://i.imgur.com/HYmk6nh.png)
+<p align="center"><img src="https://i.imgur.com/TuqEPE4.png" alt="Settings" width="730"></p>
 
-### Scroll down to "Github pages", and select the `master` branch as source
 
-> ![](https://i.imgur.com/W3LTRCK.png)
+### In the "Github pages" section, select the `master` branch as source and click "Save"
+
+<p align="center"><img src="https://i.imgur.com/08qKY7V.png" alt="GitHub Pages" width="776"></p>
 
 
 ### That's it !
